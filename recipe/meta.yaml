@@ -3,7 +3,7 @@
 
 package:
   name: r-fastmatch
-  version: {{ version|replace("-", "_") }}
+  version: "{{ version|replace("-", "_") }}"
 
 source:
   fn: fastmatch_{{ version }}.tar.gz
